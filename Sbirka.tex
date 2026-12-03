@@ -491,6 +491,131 @@
 		\end{enumerate}
 	\end{homework}
 
+\begin{homework}
+	\exercise[1.12.2026]{Atom vodíku a těžší atomy}
+		{\bf Vodík} se nachází ve vzbuzeném stavu s hlavním kvantovým číslem $n=2$.
+		Radiální části $R_{nl}(r)$ vlnových funkcí pro $2s$ a $2p$ stavy jsou
+		\begin{align*}
+			R_{20}(r)&=2\left(\frac{1}{2a_{0}}\right)^{\frac{3}{2}}\left(1-\frac{r}{2a_{0}}\right)\e^{-\frac{r}{2a_0}},&
+			R_{21}(r)&=\frac{1}{\sqrt{3}}\left(\frac{1}{2a_{0}}\right)^{\frac{3}{2}}\frac{r}{a_{0}}\e^{-\frac{r}{2a_{0}}},
+		\end{align*}
+		kde $a_{0}$ je Bohrův poloměr.
+
+		\begin{enumerate}
+			\item\emph{(4 body)}
+				Nalezněte vzdálenost $r_{nl}^{\mathrm{max}}$ od jádra, na které naměříte elektron ve stavech $2s$ a $2p$ s největší pravděpodobností, tj. vzdálenost, ve které je radiální hustota pravděpodobnosti $P_{nl}(r)=r^{2}\abs{R_{nl}(r)}^{2}$ maximální.
+				Hustota pravděpodobnosti může mít více lokálních maxim; určete všechna a rozhodněte, které je globální.
+
+			\item\emph{(4 body)}
+				Určete střední poloměr atomu (střední hodnotu vzdálenosti $\langle r\rangle_{nl}$ od jádra, na které naměříte elektron) pro oba stavy $2s$ a $2p$.
+
+			\item\emph{(4 body)}
+				Zakreslete do grafu radiální hustoty pravděpodobnosti $P_{nl}(r)$ a vyznačte $r_{nl}^{\mathrm{max}}$ a $\langle r\rangle_{nl}$ pro oba stavy $2s$ a $2p$.
+				Která z těchto hodnot odpovídá Bohrovu poloměru slupky s $n=2$?
+
+			\item\emph{(6 bodů)}
+				Izolovaný atom vodíku se ze stavu $2p$ vrátí do základního stavu v průměru za $t_{2p}=1\c6\unit{ns}$. 
+				Ve stavu $2s$ vydrží v průměru $t_{2s}=0\c12\unit{s}$, tedy zhruba $10^{8}$krát déle.
+				Jakou vlnovou délku má foton vyzářený při tomto přechodu? Bude viditelný pouhým okem?
+				
+				Stav $2s$ přechází do stavu $1s$ v převážné většině případů za vyzáření dvou fotonů najednou.
+				Co můžete říct o jejich energiích? Může být některý z fotonů viditelný?
+				Vysvětlete, proč je dvoufotonový přechod preferovaný oproti jednofotonovému.
+		\end{enumerate}
+
+
+
+		{\bf Lithium} má elektronovou konfiguraci $1s^{2}2s^{1}$.
+		Zatímco ve vodíku mají stavy $2s$ a $2p$ stejnou energii (zanedbáme-li jemnou strukturu), v lithiu je valenční elektron ve stavu $2s$ vázán výrazně silněji než ve $2p$.
+		Přechod $2p\to 2s$ dává červenou čáru o vlnové délce $\lambda=670\c8\unit{nm}$, která barví plamen červeně (využívané v ohňostrojích).
+
+		\begin{enumerate}
+			\setcounter{enumi}{4}
+			\item\emph{(4 body)}
+				Spočítejte pravděpodobnost, že vodíkový elektron ve stavu $2s$, resp. $2p$, najdeme blíž než $r_c = a_0/2$ od jádra, což je odhad velikosti vnitřní slupky $1s^{2}$ v lithiu.
+				Integrál můžete počítat numericky pomocí výpočetního softwaru; v tom případě uveďte, jaký software jste použili.
+				Kolikrát je pravděpodobnost pro $2s$ větší? 
+
+			\item\emph{(4 body)}
+				První ionizační energie lithia je $E_{1}^{(i)}=5\c39\unit{eV}$. 
+				Z ní a z vlnové délky $\lambda$ určete vazebnou energii elektronu ve stavech $2s$ a $2p$ lithia.
+				Pro oba stavy určete efektivní náboj $Z_{\mathrm{ef}}$ ze vztahu 
+				\begin{equation*}
+					E_{n} = E_{0}\frac{Z_{\mathrm{ef}}^{2}}{n^{2}},
+				\end{equation*}
+				kde $E_{0}=-13\c6\unit{eV}$.
+				Výsledek vysvětlete na základě předchozího bodu.
+
+			\item\emph{(4 body)}
+				Určete elektronovou konfiguraci a pomocí Hundových pravidel symbol $^{2S+1}L_J$ základního stavu (kvantová čísla $L$, $S$, $J$) pro dva libovolně vybrané atomy z následující tabulky:
+				\begin{table*}[!h]
+					\centering
+					\begin{tabular}{|c|c|c||c|c|c|}
+						\hline
+						prvek & symbol & $Z$ & prvek & symbol & $Z$ \\
+						\hline
+						síra & S & 16 & chlor & Cl & 17 \\
+						titan & Ti & 22 & kobalt & Co & 27 \\
+						arsen & As & 33 & brom & Br & 35 \\
+						cín & Sn & 50 & antimon & Sb & 51 \\
+						\hline
+					\end{tabular}
+				\end{table*}
+		\end{enumerate}
+
+		\newpage
+\end{homework}
+
+\begin{homework}
+	\exercise[15.12.2026]{Zjednodušený model atomu helia}
+	\emph{Ve skutečném atomu helia vyžaduje výpočet přímého a výměnného integrálu netriviální integraci přes šest souřadnic. 
+	V~této úloze se uvažuje jednoduchý model, ve kterém lze všechno spočítat analyticky, a který přitom obsahuje stejnou fyziku: Pauliho vylučovací princip, výměnný člen a rozdělení stavů na singlety (\uv{parastavy}) a triplety	(\uv{ortostavy}).}
+
+	Dva elektrony (spin $\tfrac12$, hmotnost $M$) jsou uzavřeny v~jednorozměrné nekonečně hluboké potenciálové jámě $0<x<L$ a vzájemně se odpuzují
+kontaktní interakcí:
+\begin{equation*}
+  \hat H = \hat h_1 + \hat h_2 + \hat V, \qquad
+  \hat h_j = -\frac{\hbar^2}{2M}\frac{\partial^2}{\partial x_j^2} + U(x_j), \qquad
+  \hat V = g\,\delta(x_1-x_2),	
+\end{equation*}
+kde $U$ je potenciál jámy [$U(x) = 0$ pro $0 < x < L$, jinak $U(x)=\infty$], $g>0$ je konstanta (s~rozměrem energie\,$\times$\,délka) a $\delta$ je Diracova $\delta$-funkce.
+Jednočásticové normalizované vlastní funkce a energie jámy jsou
+\begin{equation*}
+  \varphi_n(x)=\sqrt{\frac{2}{L}}\,\sin\frac{n\pi x}{L}, \qquad
+  E_n = n^2\varepsilon, \qquad
+  \varepsilon = \frac{\pi^2\hbar^2}{2ML^2}, \qquad n = 1, 2, 3,\dots
+\end{equation*}
+Interakci $\hat V$ považujte za poruchu.
+
+%-----------------------------------------------------------------
+\begin{enumerate}
+  \item \emph{(5 bodů)} Najděte čtyři nejnižší energetické hladiny dvojice neinteragujících elektronů.
+        Pro každou z~nich napište vlnové funkce ve tvaru (prostorová část)\,$\times$\,(spinová část), uveďte možné hodnoty celkového spinu $S$ a degeneraci hladiny (včetně spinu).
+  \item \emph{(4 body)} Pro konfiguraci, v~níž jsou elektrony ve stavech $\varphi_n$ a $\varphi_m$ ($n\neq m$), napište přímý integrál $A_{nm}$ a výměnný integrál $B_{nm}$.
+        Ukažte, že pro zadanou kontaktní interakci $\hat{V}$ platí $A_{nm}=B_{nm}$.
+		\emph{Nápověda:} Pro integrál Diracovy $\delta$-funkce platí $\int_{-\infty}^{\infty} f(x)\delta(x-a)dx = f(a)$.
+  \item \emph{(4 body)} Spočtěte $A_{nm}$ pro $n\neq m$ a $A_{nn}$.
+        \emph{Nápověda:} $\sin^2\alpha = \tfrac12(1-\cos 2\alpha)$.
+  \item \emph{(4 body)} Určete energie hladin z~bodu 1. v~prvním řádu poruchové teorie a načrtněte diagram hladin (neporušené hladiny vedle porušených). 
+  		Jak velké je singletně-tripletní rozštěpení konfigurace $(1, 2)$? Závisí na tom, o~jakou
+        konkrétní konfiguraci $(n, m)$ jde?
+  \item \emph{(6 bodů)} Vykreslete na počítači jako konturové grafy hustotu pravděpodobnosti prostorové části singletu a tripletu konfigurace $(1, 2)$ v~rovině $(x_1, x_2)$ a konturový graf hustoty pravděpodobnosti pro dva rozlišitelné elektrony ve stavu $\varphi_1(x_1)\varphi_2(x_2)$.
+  		Vyznačte hustotu pravděpodobnosti na přímce $x_1=x_2$ pro všechny tři případy.
+		\emph{Poznámka:} Hustota pravděpodobnosti na přímce $x_1=x_2$ pro tripletní stav se nazývá \uv{Fermiho díra}.
+
+  \item \emph{(5 bodů)} Ukažte, že energie čtyř stavů konfigurace $(1, 2)$ lze v~prvním řádu poruchové teorie zapsat jako vlastní hodnoty efektivního hamiltoniánu
+        \begin{equation*}
+			\hat H_\mathrm{ef} = C + D\,\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2,
+		\end{equation*}
+        který působí jen na spinové proměnné. 
+		Určete $C$ a $D$ a vyjádřete je pomocí $E^{(0)}_{12}$ (energie neinteragujících elektronů), $A_{12}$ a $B_{12}$. 
+		\emph{Nápověda:} vyjádřete $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ pomocí $\hat{\mathbf S}^2=(\hat{\mathbf S}_1+\hat{\mathbf S}_2)^2$.
+  \item \emph{(2 body)} Hamiltonián $\hat H$ spinové proměnné vůbec neobsahuje. 
+  		Jak je možné, že energie v tomto efektivním popisu závisí na vzájemné orientaci spinů? 
+		Zvýhodňuje efektivní interakce rovnoběžné, nebo antiparalelní spiny?
+\end{enumerate}	
+\end{homework}
+
 % \begin{homework}
 % \exercise[9.10.2023]{Žárovka}
 % 	\begin{enumerate}
